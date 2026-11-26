@@ -1973,7 +1973,7 @@
       font-size: 0.82rem;
       color: var(--ink);
       line-height: 1.45;
-      animation: qrisReveal 0.25s ease forwards;
+      animation: boxFadeIn 0.25s ease forwards;
     }
 
     [data-theme="light"] .lunas-notice-banner {
@@ -1991,7 +1991,7 @@
       margin-top: 10px;
       margin-bottom: 6px;
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
-      animation: qrisReveal 0.25s ease forwards;
+      animation: boxFadeIn 0.25s ease forwards;
     }
 
     [data-theme="light"] .dp-notice-banner {
@@ -2031,25 +2031,6 @@
       color: var(--ink);
     }
 
-    .qris-dp-reminder {
-      display: inline-block;
-      margin-top: 8px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: #fbbf24;
-      background: rgba(245, 158, 11, 0.16);
-      border: 1px solid rgba(245, 158, 11, 0.4);
-      padding: 5px 12px;
-      border-radius: 6px;
-      animation: qrisReveal 0.25s ease;
-    }
-
-    [data-theme="light"] .qris-dp-reminder {
-      color: #b45309;
-      background: rgba(245, 158, 11, 0.12);
-      border-color: rgba(217, 119, 6, 0.3);
-    }
-
     /* =========================================================================
        BANK TRANSFER CARD (BSI - YAYASAN USAMAH BIN ZAID BANTEN)
        ========================================================================= */
@@ -2063,7 +2044,7 @@
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
       position: relative;
       overflow: hidden;
-      animation: qrisReveal 0.28s ease forwards;
+      animation: boxFadeIn 0.28s ease forwards;
     }
 
     [data-theme="light"] .bank-card {
@@ -2268,438 +2249,14 @@
       color: #0f766e;
     }
 
-    /* Payment Method & QRIS Showcase */
-    .payment-methods-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-      margin-top: 6px;
-    }
-
-    .pay-method-card {
-      display: block;
-      position: relative;
-      background: var(--card);
-      border: 1.5px solid var(--card-border);
-      border-radius: var(--radius-md);
-      padding: 16px 18px;
-      cursor: pointer;
-      box-shadow: var(--shadow-sm);
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-      user-select: none;
-    }
-
-    .pay-method-card:hover {
-      border-color: var(--primary);
-      background: var(--card-hover);
-      box-shadow: 0 4px 18px var(--primary-glow);
-      transform: translateY(-1px);
-    }
-
-    .pay-method-card.expanded {
-      border: 2px solid var(--primary);
-      box-shadow: 0 0 22px var(--primary-glow);
-      background: linear-gradient(145deg, rgba(21, 36, 27, 0.95), rgba(13, 22, 17, 0.95));
-    }
-
-    [data-theme="light"] .pay-method-card {
-      background: #ffffff;
-      border-color: rgba(101, 163, 13, 0.28);
-    }
-
-    [data-theme="light"] .pay-method-card:hover {
-      background: #f9fbf8;
-      border-color: var(--primary);
-    }
-
-    [data-theme="light"] .pay-method-card.expanded {
-      background: #ffffff;
-      border-color: var(--primary);
-      box-shadow: 0 8px 24px rgba(77, 124, 15, 0.2);
-    }
-
-    .pay-method-card input[type="radio"] {
-      position: absolute;
-      opacity: 0;
-      pointer-events: none;
-    }
-
-    .pay-method-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 6px;
-    }
-
-    .pay-method-title {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1.05rem;
-      font-weight: 800;
-      color: var(--ink);
-    }
-
-    .pay-icon {
-      font-size: 1.25rem;
-    }
-
-    .pay-badge-official {
-      font-family: var(--font-display);
-      font-size: 0.72rem;
-      font-weight: 800;
-      background: var(--ok-bg);
-      color: var(--primary);
-      border: 1px solid var(--primary);
-      padding: 2px 8px;
-      border-radius: 4px;
-      letter-spacing: 0.04em;
-    }
-
-    .pay-toggle-indicator {
-      font-size: 0.8rem;
-      font-weight: 800;
-      background: var(--primary);
-      color: var(--primary-ink);
-      padding: 4px 12px;
-      border-radius: 999px;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.25s ease;
-      box-shadow: 0 2px 8px var(--primary-glow);
-    }
-
-    .pay-toggle-chevron {
-      font-size: 0.72rem;
-      transition: transform 0.25s ease;
-      display: inline-block;
-    }
-
-    .pay-hint-pill {
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: var(--primary);
-      background: var(--ok-bg);
-      border: 1px solid var(--primary);
-      padding: 3px 12px;
-      border-radius: 999px;
-      transition: all 0.2s;
-      user-select: none;
-    }
-
-    .pay-hint-pill:hover {
-      background: var(--primary);
-      color: var(--primary-ink);
-    }
-
-    .pay-method-desc {
-      font-size: 0.85rem;
-      color: var(--ink-secondary);
-      line-height: 1.45;
-    }
-
-    /* Animated reveal when .qris-showcase-box is displayed */
-    @keyframes qrisReveal {
+    @keyframes boxFadeIn {
       from {
         opacity: 0;
-        transform: translateY(-8px);
+        transform: translateY(6px);
       }
-
       to {
         opacity: 1;
         transform: translateY(0);
-      }
-    }
-
-    .qris-showcase-box:not(.hide) {
-      animation: qrisReveal 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-
-    /* QRIS Showcase Box */
-    .qris-showcase-box {
-      background: linear-gradient(145deg, rgba(21, 36, 27, 0.95), rgba(13, 22, 17, 0.95));
-      border: 1.5px solid var(--card-border);
-      border-radius: var(--radius-lg);
-      padding: 20px;
-      margin-top: 14px;
-      margin-bottom: 18px;
-      box-shadow: var(--shadow-md);
-      position: relative;
-      overflow: hidden;
-    }
-
-    [data-theme="light"] .qris-showcase-box {
-      background: linear-gradient(145deg, #ffffff, #f7faf5);
-      border-color: rgba(101, 163, 13, 0.35);
-      box-shadow: 0 10px 30px rgba(19, 36, 25, 0.08);
-    }
-
-    .qris-showcase-box::before {
-      content: "";
-      position: absolute;
-      top: -60px;
-      right: -60px;
-      width: 140px;
-      height: 140px;
-      background: radial-gradient(circle, var(--primary-glow) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    .qris-amount-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      padding-bottom: 16px;
-      margin-bottom: 18px;
-      border-bottom: 1px dashed var(--line);
-    }
-
-    .qris-amount-label {
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      display: block;
-      margin-bottom: 2px;
-    }
-
-    .qris-amount-val {
-      font-family: var(--font-display);
-      font-size: 1.75rem;
-      font-weight: 900;
-      color: var(--primary);
-      letter-spacing: -0.02em;
-      line-height: 1.1;
-    }
-
-    .qris-amount-sub {
-      font-size: 0.82rem;
-      color: var(--ink-secondary);
-      font-weight: 500;
-      display: block;
-      margin-top: 4px;
-    }
-
-    .qris-status-tag {
-      font-size: 0.76rem;
-      font-weight: 800;
-      background: rgba(34, 197, 94, 0.15);
-      color: #4ade80;
-      border: 1px solid rgba(34, 197, 94, 0.3);
-      padding: 5px 12px;
-      border-radius: 999px;
-      white-space: nowrap;
-    }
-
-    [data-theme="light"] .qris-status-tag {
-      background: #ecfdf5;
-      color: #15803d;
-      border-color: #86efac;
-    }
-
-    .qris-qr-wrapper {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-      margin-bottom: 18px;
-    }
-
-    .qris-qr-frame {
-      width: 180px;
-      max-width: 100%;
-      background: #ffffff;
-      padding: 10px;
-      border-radius: var(--radius-md);
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-      border: 2px solid rgba(132, 204, 22, 0.4);
-      flex-shrink: 0;
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-      cursor: pointer;
-    }
-
-    .qris-qr-frame:hover {
-      transform: scale(1.02);
-      box-shadow: 0 12px 30px var(--primary-glow);
-    }
-
-    .qris-qr-img {
-      width: 100%;
-      height: auto;
-      display: block;
-      border-radius: 8px;
-    }
-
-    .qris-merchant-details {
-      flex: 1;
-      min-width: 220px;
-    }
-
-    .qris-merchant-title {
-      font-family: var(--font-display);
-      font-size: 1.12rem;
-      font-weight: 900;
-      color: var(--ink);
-      letter-spacing: 0.02em;
-      margin-bottom: 6px;
-    }
-
-    .qris-nmid-row {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--bg);
-      border: 1px solid var(--line);
-      padding: 4px 10px;
-      border-radius: 6px;
-      font-family: monospace;
-      font-size: 0.85rem;
-      margin-bottom: 10px;
-    }
-
-    .nmid-label {
-      color: var(--muted);
-      font-weight: 700;
-    }
-
-    .nmid-code {
-      font-weight: 800;
-      color: var(--primary);
-    }
-
-    .btn-copy-nmid {
-      background: transparent;
-      border: none;
-      color: var(--ink-secondary);
-      font-size: 0.75rem;
-      font-weight: 700;
-      cursor: pointer;
-      padding: 2px 6px;
-      border-radius: 4px;
-      transition: background 0.2s, color 0.2s;
-    }
-
-    .btn-copy-nmid:hover {
-      background: var(--card-border);
-      color: var(--ink);
-    }
-
-    .qris-scan-hint {
-      font-size: 0.82rem;
-      color: var(--ink-secondary);
-      line-height: 1.45;
-      margin-bottom: 14px;
-    }
-
-    .qris-action-buttons {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .btn-qris-action {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      padding: 8px 14px;
-      border-radius: 8px;
-      cursor: pointer;
-      text-decoration: none;
-      transition: all 0.2s;
-    }
-
-    .btn-qris-download {
-      background: var(--primary);
-      color: var(--primary-ink);
-      border: 1px solid var(--primary);
-    }
-
-    .btn-qris-download:hover {
-      background: var(--primary-hover);
-      box-shadow: 0 4px 12px var(--primary-glow);
-    }
-
-    .btn-qris-zoom {
-      background: var(--card);
-      color: var(--ink);
-      border: 1px solid var(--card-border);
-    }
-
-    .btn-qris-zoom:hover {
-      background: var(--card-hover);
-      border-color: var(--primary);
-    }
-
-    /* Steps guide */
-    .qris-steps-guide {
-      background: rgba(0, 0, 0, 0.2);
-      border: 1px solid var(--line);
-      border-radius: var(--radius-md);
-      padding: 12px 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    [data-theme="light"] .qris-steps-guide {
-      background: rgba(0, 0, 0, 0.03);
-    }
-
-    .step-guide-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      font-size: 0.82rem;
-      color: var(--ink-secondary);
-      line-height: 1.4;
-    }
-
-    .step-guide-item b {
-      color: var(--ink);
-    }
-
-    .step-num {
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      background: var(--ok-bg);
-      color: var(--primary);
-      border: 1px solid var(--primary);
-      font-size: 0.72rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: 1px;
-    }
-
-    @media (max-width: 520px) {
-      .qris-qr-wrapper {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-      }
-
-      .qris-merchant-details {
-        text-align: center;
-      }
-
-      .qris-action-buttons {
-        justify-content: center;
-      }
-
-      .qris-amount-row {
-        flex-direction: column;
-        align-items: flex-start;
       }
     }
 
@@ -3887,15 +3444,11 @@
     }
 
     /* Clean overrides for old green shades in cards & buttons */
-    .skema-card.active,
-    .pay-method-card.expanded,
-    .qris-showcase-box {
+    .skema-card.active {
       background: linear-gradient(145deg, rgba(6, 35, 49, 0.96), rgba(3, 21, 30, 0.98));
     }
 
     [data-theme="light"] .skema-card.active,
-    [data-theme="light"] .pay-method-card.expanded,
-    [data-theme="light"] .qris-showcase-box,
     [data-theme="light"] .lunas-notice-banner {
       background: linear-gradient(145deg, #ffffff, #f0fdfa);
       border-color: var(--primary);
@@ -4465,15 +4018,11 @@
                 <div class="bank-nominal-val" id="nominalTransferVal">Rp 500.000</div>
               </div>
 
-              <!-- Petunjuk & Opsi QRIS -->
-              <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-                <small style="color:var(--muted); font-size:0.76rem;">
-                  💡 Selesai transfer, simpan struk & lampirkan pada form di bawah.
+              <!-- Petunjuk Transfer -->
+              <div style="margin-top:12px;">
+                <small style="color:var(--muted); font-size:0.78rem; display:block; line-height:1.5;">
+                  💡 <b>Petunjuk:</b> Silakan lakukan transfer ke rekening Bank BSI di atas sesuai nominal skema yang dipilih. Simpan &amp; lampirkan struk / bukti transfer pada formulir di bawah ini.
                 </small>
-                <button type="button" class="btn-secondary" onclick="openQrisZoomModal()"
-                  style="padding:6px 14px; font-size:0.76rem; min-height:auto; display:inline-flex; align-items:center; gap:5px; border-radius:999px;">
-                  <span>📱</span> <span>Opsi Bayar via QRIS</span>
-                </button>
               </div>
             </div>
           </div>
@@ -4786,38 +4335,6 @@
       </div>
       <button type="button" class="btn-modal-view-pass" onclick="closeInfoPosterModal()" style="width:100%;">Tutup
         Galeri Poster</button>
-    </div>
-  </div>
-
-  <!-- POPUP MODAL: ZOOM QRIS PEMBAYARAN -->
-  <div class="modal-overlay hide" id="qrisZoomModal" role="dialog" aria-modal="true"
-    aria-labelledby="modalQrisZoomTitle" onclick="if(event.target===this)closeQrisZoomModal()">
-    <div class="modal-card" style="max-width: 440px; padding: 22px; text-align: center;">
-      <button type="button" class="modal-close" onclick="closeQrisZoomModal()" aria-label="Tutup">&times;</button>
-      <div class="modal-celebrate-badge" style="background:#0284c7; color:#fff; margin-bottom:10px;">📱 SCAN & BAYAR
-      </div>
-      <h3 id="modalQrisZoomTitle"
-        style="font-family:var(--font-display); font-size:1.15rem; color:var(--ink); margin-bottom:4px;">QRIS Adventure
-        Temansatujalan</h3>
-      <p style="font-size:0.82rem; color:var(--ink-secondary); margin-bottom:12px;">NMID: ID1025375876469 • Bebas Biaya
-        Admin</p>
-
-      <div
-        style="background:#ffffff; padding:12px; border-radius:var(--radius-md); box-shadow:0 8px 30px rgba(0,0,0,0.4); display:inline-block; margin-bottom:14px; max-width:100%;">
-        <img src="./qris.png" alt="QRIS Pembayaran TSJ"
-          style="width:100%; max-width:320px; height:auto; display:block; margin:0 auto; border-radius:8px;">
-      </div>
-
-      <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
-        <a href="./qris.png" download="QRIS-TemanSatuJalan.png" class="btn-modal-join"
-          style="padding:10px 18px; font-size:0.88rem; text-decoration:none; display:inline-flex; align-items:center; gap:6px;">
-          <span>📥</span> Unduh QRIS
-        </a>
-        <button type="button" class="btn-modal-view-pass" onclick="closeQrisZoomModal()"
-          style="padding:10px 18px; font-size:0.88rem;">
-          Tutup
-        </button>
-      </div>
     </div>
   </div>
 
@@ -5375,11 +4892,11 @@
               }
             }
             renumberCards();
-            updateQrisAmountDisplay();
+            updatePaymentAmountDisplay();
           });
         });
 
-        updateQrisAmountDisplay();
+        updatePaymentAmountDisplay();
       }
 
       // ==========================================
@@ -5422,7 +4939,7 @@
           if (dpBanner) dpBanner.style.display = "none";
         }
 
-        updateQrisAmountDisplay();
+        updatePaymentAmountDisplay();
       }
       window.setPaymentScheme = setPaymentScheme;
 
@@ -5438,7 +4955,7 @@
         }
       });
 
-      function updateQrisAmountDisplay() {
+      function updatePaymentAmountDisplay() {
         var buktiLabel = $("buktiTransferLabel");
         var isBertahap = (currentPaymentScheme === "Bertahap");
 
@@ -6270,79 +5787,7 @@
         if ($("infoPosterModal")) $("infoPosterModal").classList.add("hide");
       };
 
-      // ==========================================
-      // QRIS PAYMENT & NMID HANDLERS
-      // ==========================================
-      window.copyNmid = function () {
-        var code = "ID1025375876469";
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(code).then(function () {
-            showToast("✓ NMID " + code + " berhasil disalin!");
-          }).catch(function () {
-            prompt("Salin NMID QRIS:", code);
-          });
-        } else {
-          prompt("Salin NMID QRIS:", code);
-        }
-      };
-
-      window.openQrisZoomModal = function () {
-        if ($("qrisZoomModal")) $("qrisZoomModal").classList.remove("hide");
-      };
-
-      window.closeQrisZoomModal = function () {
-        if ($("qrisZoomModal")) $("qrisZoomModal").classList.add("hide");
-      };
-
-      // ==========================================
-      // TOGGLE QRIS SHOWCASE (KLIK BARU MUNCUL)
-      // ==========================================
-      window.toggleQrisShowcase = function (forceState) {
-        var box = $("qrisShowcaseBox");
-        var card = $("payMethodCard");
-        var text = $("payToggleText");
-        var chevron = $("payToggleChevron");
-        var badge = $("payToggleBadge");
-        if (!box) return;
-
-        var isCurrentlyHidden = box.classList.contains("hide");
-        var shouldShow = (typeof forceState === "boolean") ? forceState : isCurrentlyHidden;
-
-        if (shouldShow) {
-          box.classList.remove("hide");
-          if (card) {
-            card.classList.add("expanded");
-            card.setAttribute("aria-expanded", "true");
-          }
-          if (text) text.textContent = "Sembunyikan QRIS";
-          if (chevron) chevron.style.transform = "rotate(180deg)";
-          if (badge) badge.textContent = "▲ Sembunyikan QRIS";
-          updateQrisAmountDisplay();
-          try {
-            box.scrollIntoView({ behavior: "smooth", block: "nearest" });
-          } catch (e) { }
-        } else {
-          box.classList.add("hide");
-          if (card) {
-            card.classList.remove("expanded");
-            card.setAttribute("aria-expanded", "false");
-          }
-          if (text) text.textContent = "Tampilkan Kode QRIS";
-          if (chevron) chevron.style.transform = "rotate(0deg)";
-          if (badge) badge.textContent = "👆 Klik untuk Tampilkan QRIS";
-        }
-      };
-
-      if ($("payMethodCard")) {
-        $("payMethodCard").addEventListener("keydown", function (e) {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            toggleQrisShowcase();
-          }
-        });
-      }
-
-      // ==========================================
+            // ==========================================
       // UNDUH DATA SPREADSHEET (.CSV) LOKAL
       // ==========================================
       window.downloadCurrentCsv = function () {
@@ -6426,7 +5871,6 @@
         if (e.key === "Escape") {
           closeGroupModal();
           closeInfoPosterModal();
-          closeQrisZoomModal();
         }
       });
 

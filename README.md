@@ -131,7 +131,6 @@ TSJ - Salin/
 ├── 4.png                            # Slide 1: Poster Utama "Belajar Sebelum Berlayar"
 ├── 5.png                            # Slide 2: Poster Benefit, Fasilitas & Buku Pulih Bersama Allah
 ├── 6.png                            # Slide 3: Poster Silabus 6 Pertemuan & Kelas Hybrid
-├── qris.png                         # Kode QRIS resmi untuk pembayaran
 ├── google-apps-script.js            # Script integrasi otomatis, dashboard & presensi Google Sheets
 └── README.md                        # Dokumentasi proyek
 ```
