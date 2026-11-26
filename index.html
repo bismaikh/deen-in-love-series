@@ -2050,6 +2050,224 @@
       border-color: rgba(217, 119, 6, 0.3);
     }
 
+    /* =========================================================================
+       BANK TRANSFER CARD (BSI - YAYASAN USAMAH BIN ZAID BANTEN)
+       ========================================================================= */
+    .bank-card {
+      background: linear-gradient(145deg, rgba(6, 35, 49, 0.98), rgba(4, 25, 36, 0.98));
+      border: 1.5px solid rgba(45, 212, 191, 0.35);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin-top: 14px;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      position: relative;
+      overflow: hidden;
+      animation: qrisReveal 0.28s ease forwards;
+    }
+
+    [data-theme="light"] .bank-card {
+      background: linear-gradient(145deg, #f0fdfa, #ffffff);
+      border-color: rgba(20, 184, 166, 0.45);
+      box-shadow: 0 8px 24px rgba(20, 184, 166, 0.12);
+    }
+
+    .bank-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #2dd4bf, #38bdf8, #fbbf24);
+    }
+
+    .bank-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed var(--line);
+    }
+
+    .bank-brand-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .bank-icon-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: rgba(45, 212, 191, 0.15);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      border: 1px solid rgba(45, 212, 191, 0.3);
+    }
+
+    .bank-name-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .bank-name-main {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+    }
+
+    .bank-code-tag {
+      font-size: 0.75rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .bank-acc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      align-items: stretch;
+    }
+
+    .bank-acc-box {
+      background: rgba(2, 19, 28, 0.65);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    [data-theme="light"] .bank-acc-box {
+      background: #ffffff;
+      border-color: #cbd5e1;
+    }
+
+    .bank-acc-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .bank-acc-num-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .bank-acc-num {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 900;
+      color: var(--primary);
+      letter-spacing: 1.5px;
+    }
+
+    [data-theme="light"] .bank-acc-num {
+      color: #0f766e;
+    }
+
+    .btn-copy-rek {
+      background: rgba(45, 212, 191, 0.16);
+      color: var(--primary);
+      border: 1px solid var(--primary);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.2s ease;
+      font-family: var(--font-display);
+    }
+
+    .btn-copy-rek:hover {
+      background: var(--primary);
+      color: var(--primary-ink);
+      transform: translateY(-1px);
+    }
+
+    .bank-holder-box {
+      background: rgba(2, 19, 28, 0.65);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    [data-theme="light"] .bank-holder-box {
+      background: #ffffff;
+      border-color: #cbd5e1;
+    }
+
+    .bank-holder-name {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.98rem;
+      color: var(--ink);
+    }
+
+    [data-theme="light"] .bank-holder-name {
+      color: #0f172a;
+    }
+
+    .bank-nominal-bar {
+      margin-top: 12px;
+      padding: 11px 14px;
+      background: rgba(45, 212, 191, 0.08);
+      border: 1px solid rgba(45, 212, 191, 0.22);
+      border-radius: var(--radius-sm);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    [data-theme="light"] .bank-nominal-bar {
+      background: #ecfdf5;
+      border-color: #a7f3d0;
+    }
+
+    .bank-nominal-label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    [data-theme="light"] .bank-nominal-label {
+      color: #15803d;
+    }
+
+    .bank-nominal-val {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1.15rem;
+      color: var(--primary);
+    }
+
+    [data-theme="light"] .bank-nominal-val {
+      color: #0f766e;
+    }
+
     /* Payment Method & QRIS Showcase */
     .payment-methods-grid {
       display: grid;
@@ -4204,6 +4422,60 @@
                 <li><b>Total Keseluruhan:</b> Pas <b>Rp 500.000</b> (bebas bunga / biaya tambahan). Konfirmasi pelunasan bertahap dilakukan via WhatsApp panitia.</li>
               </ul>
             </div>
+
+            <!-- Rekening Pembayaran Resmi: Bank BSI -->
+            <div class="bank-card" id="bankPaymentCard">
+              <div class="bank-header-row">
+                <div class="bank-brand-title">
+                  <div class="bank-icon-badge">🏛️</div>
+                  <div class="bank-name-text">
+                    <span class="bank-name-main">Bank Syariah Indonesia (BSI)</span>
+                    <span class="bank-code-tag">Kode Bank: <b>451</b> • Rekening Resmi Pendaftaran</span>
+                  </div>
+                </div>
+                <span class="pill" style="background:var(--ok-bg); color:var(--primary); border:1px solid var(--primary); font-size:0.75rem;">
+                  ✅ Rekening Resmi Panitia
+                </span>
+              </div>
+
+              <div class="bank-acc-grid">
+                <!-- Nomor Rekening + Tombol Salin -->
+                <div class="bank-acc-box">
+                  <div class="bank-acc-label">Nomor Rekening BSI</div>
+                  <div class="bank-acc-num-row">
+                    <span class="bank-acc-num" id="bankAccNumber">1811202001</span>
+                    <button type="button" class="btn-copy-rek" onclick="copyRekening()" id="btnCopyRek" title="Salin nomor rekening BSI">
+                      <span>📋</span> <span id="btnCopyRekText">Salin</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Atas Nama Yayasan -->
+                <div class="bank-holder-box">
+                  <div class="bank-acc-label">Atas Nama Rekening (a.n.)</div>
+                  <div class="bank-holder-name">Yayasan Usamah Bin Zaid Banten</div>
+                </div>
+              </div>
+
+              <!-- Rincian Nominal Transfer Sesuai Skema -->
+              <div class="bank-nominal-bar">
+                <div class="bank-nominal-label">
+                  <span>💰 Nominal Transfer (<span id="nominalTransferSchemeText">Lunas</span>):</span>
+                </div>
+                <div class="bank-nominal-val" id="nominalTransferVal">Rp 500.000</div>
+              </div>
+
+              <!-- Petunjuk & Opsi QRIS -->
+              <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+                <small style="color:var(--muted); font-size:0.76rem;">
+                  💡 Selesai transfer, simpan struk & lampirkan pada form di bawah.
+                </small>
+                <button type="button" class="btn-secondary" onclick="openQrisZoomModal()"
+                  style="padding:6px 14px; font-size:0.76rem; min-height:auto; display:inline-flex; align-items:center; gap:5px; border-radius:999px;">
+                  <span>📱</span> <span>Opsi Bayar via QRIS</span>
+                </button>
+              </div>
+            </div>
           </div>
 
           <!-- Unggah Struk / Bukti Pembayaran -->
@@ -4391,7 +4663,7 @@
         </div>
         <div class="pass-row">
           <span class="pass-label">Metode Pembayaran</span>
-          <span class="pass-value" style="color:var(--ink-secondary); font-weight:600;">QRIS Resmi (ADVENTURE TEMANSATUJALAN)</span>
+          <span class="pass-value" id="passMetodeBayar" style="color:var(--ink-secondary); font-weight:600;">Bank BSI (1811202001 - Yayasan Usamah Bin Zaid Banten)</span>
         </div>
 
         <!-- Roster Seluruh Peserta yang Terdaftar -->
@@ -5175,7 +5447,31 @@
             ? "Unggah Struk / Bukti Pembayaran Bertahap (Tahap 1: Rp 200.000)"
             : "Unggah Struk / Bukti Pembayaran Lunas (Rp 500.000)";
         }
+        if ($("nominalTransferSchemeText")) {
+          $("nominalTransferSchemeText").textContent = isBertahap ? "Tahap 1 (Kunci Kuota)" : "Lunas (100%)";
+        }
+        if ($("nominalTransferVal")) {
+          $("nominalTransferVal").textContent = isBertahap ? "Rp 200.000" : "Rp 500.000";
+        }
       }
+
+      window.copyRekening = function () {
+        var rek = "1811202001";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(rek).then(function () {
+            showToast("✓ Nomor rekening BSI " + rek + " (Yayasan Usamah Bin Zaid Banten) berhasil disalin!");
+            var btnText = $("btnCopyRekText");
+            if (btnText) {
+              btnText.textContent = "Tersalin ✓";
+              setTimeout(function () { btnText.textContent = "Salin"; }, 2500);
+            }
+          }).catch(function () {
+            prompt("Salin nomor rekening BSI:", rek);
+          });
+        } else {
+          prompt("Salin nomor rekening BSI:", rek);
+        }
+      };
 
       function getSelectedTicket() {
         return document.querySelector('input[name="tk"]:checked');
@@ -5645,11 +5941,12 @@
         var sisaStr = isBertahap ? "Rp 300.000 (Sisa 2x @ Rp 150.000)" : "Rp 0 (Lunas)";
         var skemaStr = isBertahap ? "Bertahap (3x Bayar)" : "Lunas (100%)";
         var metodeStr = isBertahap
-          ? "Bukti Transfer Bertahap - Tahap 1 (Rp 200.000, Sisa Rp 300.000 dicicil 2x)"
-          : ("Bukti Transfer Lunas (" + nominalStr + ")");
+          ? "Transfer BSI Bertahap - Tahap 1 (Rp 200.000, Sisa Rp 300.000 dicicil 2x)"
+          : ("Transfer BSI Lunas (" + nominalStr + ")");
 
         if ($("passSkemaBayar")) $("passSkemaBayar").textContent = skemaStr;
         if ($("passNominalBayar")) $("passNominalBayar").textContent = isBertahap ? (nominalStr + " (Tahap 1)") : nominalStr;
+        if ($("passMetodeBayar")) $("passMetodeBayar").textContent = "Bank BSI (1811202001 - Yayasan Usamah Bin Zaid Banten)";
         if ($("passRowSisa")) {
           if (isBertahap) {
             $("passRowSisa").classList.remove("hide");

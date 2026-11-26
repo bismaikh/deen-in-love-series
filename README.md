@@ -66,8 +66,13 @@ Formulir pendaftaran interaktif bertema *Deep Ocean Midnight Teal & Luminous Cya
       - **Tahap 1 (Saat Pendaftaran)**: Rp 200.000 untuk mengunci kuota slot.
       - **Tahap 2 (Sebelum Pertemuan 1)**: Rp 150.000 maksimal H-3 kelas perdana (3 Des 2026).
       - **Tahap 3 (Pelunasan Akhir)**: Rp 150.000 maksimal sebelum Pertemuan 4 (24 Des 2026).
-  - **Seksi Bukti Transfer Pembayaran**: Terintegrasi langsung dengan drop-zone **Unggah Struk / Bukti Pembayaran** (mendukung JPG, PNG, PDF maks. 5 MB) sesuai skema pembayaran yang dipilih.
+  - **Seksi Bukti Transfer Pembayaran**: Terintegrasi langsung dengan kartu rekening resmi **Bank Syariah Indonesia (BSI)** dan drop-zone **Unggah Struk / Bukti Pembayaran** (mendukung JPG, PNG, PDF maks. 5 MB) sesuai skema pembayaran yang dipilih.
   - Bagian Kontak Wali / Keluarga Terdekat ditiadakan demi kecepatan pendaftaran.
+
+- **Rekening Resmi Pembayaran Panitia**:
+  - 🏛️ **Bank**: **Bank Syariah Indonesia (BSI)** — Kode Bank: `451`
+  - 🔢 **Nomor Rekening**: `1811202001`
+  - 👤 **Atas Nama (a.n.)**: **Yayasan Usamah Bin Zaid Banten**
 
 - **Tautan WhatsApp Group Kelas Resmi**:
   - 🥾 **Grup WhatsApp Khusus Ikhwan & Duda**: [https://chat.whatsapp.com/B7LGjbbegq6FeYh3K27vHT](https://chat.whatsapp.com/B7LGjbbegq6FeYh3K27vHT)
